@@ -15,13 +15,16 @@ function App() {
 
     try {
       setProgress(30)
-      const response = await fetch('/api/generate-assessment', {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-        },
-        body: JSON.stringify(formData),
-      })
+      const response = await fetch(
+        "https://inapposite-pamula-sailorly.ngrok-free.dev/api/generate",
+        {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+          },
+          body: JSON.stringify(formData),
+        }
+      );
 
       setProgress(60)
       
